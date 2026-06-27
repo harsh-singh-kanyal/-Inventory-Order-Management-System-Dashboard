@@ -22,9 +22,7 @@ services:
 
   # ── FastAPI Backend ──────────────────────────────────────────────
   backend:
-    build:
-      context: ./backend
-      dockerfile: Dockerfile
+    image: techboy12345/ioms-backend:latest
     container_name: ioms_backend
     restart: unless-stopped
     environment:
